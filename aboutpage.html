@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Document</title>
+</head>
+<style>
+    body {
+        background: #000;
+        color: #fff;
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+    }
+
+    /* Navbar */
+    .nav-bar {
+        width: 90;
+        padding: 20px 80px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-family: Inter;
+    }
+
+    .nav-bar h1 {
+        font-size: 60px;
+        font-weight: 700;
+        color: #fff;
+    }
+
+    .nav-bar a {
+        margin-left: 30px;
+        text-decoration: none;
+        color: #fff;
+        font-weight: 400;
+        transition: 0.3s;
+    }
+
+    .nav-bar a:nth-child(3) {
+        color: #ffd700;
+        /* Home สีเหลือง */
+    }
+
+    .nav-bar a:last-child {
+        border: 1px solid #fff;
+        padding: 8px 20px;
+        border-radius: 30px;
+        font-weight: 500;
+    }
+
+    .nav-bar a:hover {
+        color: #ffd700;
+    }
+
+    /* Content Section */
+    .content-section {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 80px 100px;
+        gap: 80px;
+    }
+
+    /* Box1 (About + Image) */
+    .box1 {
+        flex: 1;
+        text-align: center;
+    }
+
+    .box1 h1 {
+        font-size: 36px;
+        margin-bottom: 20px;
+        font-family: Lora;
+    }
+
+    .box1 img {
+        width: 200px;
+        height: auto;
+    }
+
+    /* Box2 (Text) */
+    .box2 {
+        flex: 1.5;
+    }
+
+    .box2 h3 {
+        font-family: Lora;
+        font-size: 18px;
+        font-weight: 600;
+        margin-bottom: 20px;
+    }
+
+    .box2 p {
+        font-family: Inter;
+        font-size: 16px;
+        color: #ccc;
+        line-height: 1.8;
+    }
+
+    /* Button */
+    .btn {
+        text-align: center;
+        margin-top: 40px;
+    }
+
+    .btn-outline {
+        display: inline-block;
+        text-decoration: none;
+        color: #fff;
+        border: 2px solid #fff;
+        padding: 12px 40px;
+        border-radius: 30px;
+        transition: 0.3s;
+        font-size: 18px;
+    }
+
+    .btn-outline:hover {
+        background: #fff;
+        color: #000;
+    }
+</style>
+
+<body>
+    <!-- Navbar -->
+    <div class="header">
+        <div class="nav-bar">
+            <a href="#">
+                <h1>PP SAU</h1>
+            </a>
+            <a href="./index.html">Home</a>
+            <a href="./aboutpage.html">About</a>
+            <a href="./portfoliopage.html">Portfolio</a>
+            <a href="./contactpage.html">Let's talk</a>
+        </div>
+
+    </div>
+
+    <!-- content  -->
+    <div class="content-section">
+        <div class="box1">
+            <h1>About Me</h1>
+            <img src="./image/about01.png" alt="">
+        </div>
+        <div class="box2">
+            <h3>Hi, I’m PP SAU. A passionate Front-end Web Developer based in Thailand.</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt rem odit labore unde nemo omnis sequi
+                hic sit laudantium repellendus recusandae vitae ea laborum, ipsa nisi eos autem. Blanditiis consequuntur
+                velit nesciunt aperiam odit excepturi repellat libero in enim praesentium! Ex dicta est suscipit ipsam
+                voluptate tempora voluptatum quam distinctio minus saepe nobis nulla amet fugiat sit autem deserunt
+                asperiores vitae ea, libero sed! Libero fugit non, placeat nulla quae odio asperiores ratione!
+                Accusantium placeat dolorem minus eos excepturi modi.</p>
+        </div>
+    </div>
+    <!-- btn -->
+    <div class="btn">
+        <a href="#" class="btn-outline">Download CV</a>
+    </div>
+
+</body>
+
+</html>

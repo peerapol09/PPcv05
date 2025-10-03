@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Document</title>
+</head>
+<style>
+    /* Reset */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        c
+    }
+
+    body {
+        font-family: ;
+        background: #000;
+        color: #fff;
+        line-height: 1.6;
+    }
+
+    /* Navbar */
+    .nav-bar {
+        width: 90%;
+        padding: 20px 80px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .nav-bar h1 {
+        font-family: Inter;
+        font-size: 60px;
+        font-weight: 700;
+        color: #fff;
+    }
+
+    .nav-bar a {
+        margin-left: 30px;
+        text-decoration: none;
+        color: #fff;
+        font-family: Inter;
+        font-weight: 400;
+        transition: 0.3s;
+    }
+
+    .nav-bar a:nth-child(2) {
+        color: #ffd700;
+        /* Home สีเหลือง */
+    }
+
+    .nav-bar a:last-child {
+        border: 1px solid #fff;
+        padding: 8px 20px;
+        border-radius: 30px;
+        font-weight: 500;
+    }
+
+    .nav-bar a:hover {
+        color: #ffd700;
+    }
+
+    /* Content Section */
+    .content-section {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 80px;
+    }
+
+    .text-box {
+        max-width: 50%;
+        margin-left: 300px;
+    }
+
+    .text-box h1 {
+        font-family: Lora;
+        font-size: 42px;
+        font-weight: 700;
+        margin-bottom: 20px;
+    }
+
+    .text-box p {
+        font-family: Inter;
+        font-size: 16px;
+        margin-bottom: 20px;
+        color: #ccc;
+    }
+
+    .text-box i {
+        font-size: 60px;
+        margin-right: 15px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .text-box i:hover {
+        color: #ffd700;
+    }
+
+    /* Profile Image */
+    .img-box {
+        flex: 1;
+        display: flex;
+        justify-content: flex-end;
+        margin-right: 300px;
+
+    }
+
+    .img-box img {
+        width: 300px;
+        height: 300px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 5px solid #fff;
+    }
+
+    /* Tech Stack Section */
+    .tech-stack {
+        text-align: center;
+        margin-top: 100px;
+        padding-bottom: 50px;
+    }
+
+    .tech-stack h3 {
+        margin-bottom: 20px;
+        font-size: 18px;
+    }
+
+    .stack-icons {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+    .stack-icons img {
+        width: 50px;
+        height: 50px;
+        transition: 0.3s;
+    }
+
+    .stack-icons img:hover {
+        transform: scale(1.2);
+    }
+</style>
+
+<body>
+    <div class="header">
+        <div class="nav-bar"> <a href="#">
+                <h1>PP SAU</h1>
+            </a> <a href="./index.html">Home</a>
+            <a href="./aboutpage.html">About</a>
+            <a href="./portfoliopage.html">Protfolio</a>
+            <a href="./contactpage.html">Let's talk</a>
+        </div>
+        <div class="content-section">
+            <div class="text-box">
+                <h1>Frontend web developer !</h1>
+                <p>Hi, I’m PPSAU. A passionate Front-end Web Developer based in Thailand.</p> <i
+                    class="fa-brands fa-linkedin-in"></i> <i class="fa-brands fa-github"></i>
+            </div>
+            <div class="img-box"> <img src="./image/PROFILE.jpg" alt=""> </div>
+        </div>
+        <section class="tech-stack">
+            <h3>My Tech Stacks</h3>
+            <div class="stack-icons"> <img
+                    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML"> <img
+                    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS"> <img
+                    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+                    alt="JS"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"
+                    alt="Node.js"> <img
+                    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React"> <img
+                    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java"> <img
+                    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma"> <img
+                    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="Firebase">
+            </div>
+        </section>
+    </div>
+</body>
+
+</html>
